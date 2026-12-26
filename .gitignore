@@ -1,10 +1,1 @@
-@"
-.venv/
-data/
-artifacts/
-.env
-__pycache__/
-.ipynb_checkpoints/
-"@ | Set-Content -Encoding ascii .gitignore
 
-Get-Content .gitignore
